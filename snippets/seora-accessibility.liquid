@@ -1,0 +1,176 @@
+{%- comment -%}
+  Accessibility button (bottom left; WhatsApp is bottom right) with a menu of display adjustments.
+  Choices are saved in localStorage and applied as classes on <html> before the page paints.
+  Links to the accessibility statement page (handle "הצהרת-נגישות") once it is published.
+  Rendered once from layout/theme.liquid, right after <body>.
+{%- endcomment -%}
+{%- liquid
+  assign a11y_page = pages['הצהרת-נגישות']
+  assign a11y_wa = 'שלום, אני רוצה לדווח על בעיית נגישות באתר.' | url_encode | replace: '+', '%20'
+-%}
+<script>
+  (function () {
+    try {
+      var s = JSON.parse(localStorage.getItem('seoraA11y') || '{}'), h = document.documentElement;
+      if (s.fs) h.classList.add('a11y-fs-' + s.fs);
+      ['contrast', 'gray', 'links', 'font', 'spacing', 'still', 'focus', 'cursor'].forEach(function (k) { if (s[k]) h.classList.add('a11y-' + k); });
+    } catch (e) {}
+  })();
+</script>
+<style>
+  html.a11y-fs-1 { font-size: calc(var(--font-body-scale, 1) * 62.5% * 1.15) !important; }
+  html.a11y-fs-2 { font-size: calc(var(--font-body-scale, 1) * 62.5% * 1.3) !important; }
+  html.a11y-contrast body > *:not(.seora-a11y) { filter: contrast(1.45); }
+  html.a11y-gray body > *:not(.seora-a11y) { filter: grayscale(1); }
+  html.a11y-contrast.a11y-gray body > *:not(.seora-a11y) { filter: grayscale(1) contrast(1.45); }
+  html.a11y-links a:not(.seora-a11y *) { text-decoration: underline !important; text-underline-offset: 3px; outline: 2px solid #ffbf00 !important; outline-offset: 1px; }
+  html.a11y-font body *:not(svg):not(svg *):not(.seora-a11y *) { font-family: Arial, 'Helvetica Neue', sans-serif !important; letter-spacing: .01em !important; }
+  html.a11y-spacing body *:not(.seora-a11y *) { line-height: 1.8 !important; word-spacing: .12em !important; }
+  html.a11y-still *, html.a11y-still *::before, html.a11y-still *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  html.a11y-focus *:focus { outline: 3px solid #ffbf00 !important; outline-offset: 2px !important; box-shadow: 0 0 0 5px #1c3027 !important; }
+  html.a11y-cursor, html.a11y-cursor * { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11.5-6.6.9 3.9 7.4-2.7 1.4-3.9-7.4L4 20z' fill='%23111' stroke='%23fff' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2, auto !important; }
+
+  .seora-a11y { position: fixed; left: 16px; bottom: 20px; z-index: 99; direction: rtl; font-family: Arial, sans-serif; }
+  .seora-a11y__btn { width: 56px; height: 56px; border-radius: 50%; border: 0; padding: 0; display: flex; align-items: center; justify-content: center; background: #1c3027; color: #fff; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.22); transition: transform .2s ease; }
+  .seora-a11y__btn:hover { transform: scale(1.06); }
+  .seora-a11y__btn:focus-visible { outline: 3px solid #d4b67a; outline-offset: 3px; }
+  .seora-a11y__btn svg { width: 32px; height: 32px; }
+  .seora-a11y__panel { position: absolute; left: 0; bottom: 68px; width: 340px; max-width: calc(100vw - 32px); max-height: calc(100vh - 110px); overflow: auto; background: #fff; color: #111; border-radius: 16px; box-shadow: 0 18px 48px rgba(0,0,0,.24); padding: 18px; text-align: right; }
+  .seora-a11y__panel[hidden] { display: none; }
+  .seora-a11y__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  .seora-a11y__title { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; color: #111; }
+  .seora-a11y__close { width: 36px; height: 36px; border: 0; border-radius: 50%; background: #f1f1ef; color: #111; font-size: 22px; line-height: 1; cursor: pointer; }
+  .seora-a11y__close:focus-visible, .seora-a11y__opt:focus-visible, .seora-a11y__size button:focus-visible, .seora-a11y__foot a:focus-visible, .seora-a11y__reset:focus-visible { outline: 3px solid #1c3027; outline-offset: 2px; }
+  .seora-a11y__size { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border: 1px solid #e3e3e0; border-radius: 12px; margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .seora-a11y__size div { display: flex; align-items: center; gap: 8px; }
+  .seora-a11y__size button { width: 38px; height: 38px; border: 1px solid #cfcfcb; border-radius: 10px; background: #fff; color: #111; font-size: 20px; font-weight: 700; line-height: 1; cursor: pointer; }
+  .seora-a11y__size output { min-width: 46px; text-align: center; font-size: 14px; font-weight: 700; direction: ltr; }
+  .seora-a11y__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .seora-a11y__opt { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 84px; padding: 10px 6px; border: 1px solid #e3e3e0; border-radius: 12px; background: #fff; color: #111; font: 600 14px/1.25 Arial, sans-serif; text-align: center; cursor: pointer; }
+  .seora-a11y__opt svg { width: 26px; height: 26px; }
+  .seora-a11y__opt[aria-pressed="true"] { background: #1c3027; border-color: #1c3027; color: #fff; }
+  .seora-a11y__reset { width: 100%; margin-top: 12px; padding: 12px; border: 1px solid #111; border-radius: 12px; background: #fff; color: #111; font: 700 15px Arial, sans-serif; cursor: pointer; }
+  .seora-a11y__foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 12px; font-size: 14px; }
+  .seora-a11y__foot a { color: #1c3027; text-decoration: underline; }
+  @media screen and (max-width: 749px) {
+    .seora-a11y { left: 14px; bottom: 16px; }
+    .seora-a11y--product { bottom: 92px; }
+    .seora-a11y__btn { width: 52px; height: 52px; }
+    .seora-a11y__btn svg { width: 30px; height: 30px; }
+    .seora-a11y__panel { bottom: 64px; }
+  }
+  @media screen and (min-width: 750px) { .seora-a11y { left: 24px; bottom: 24px; } }
+  @media print { .seora-a11y { display: none; } }
+</style>
+
+<div class="seora-a11y{% if template.name == 'product' %} seora-a11y--product{% endif %}" data-seora-a11y>
+  <button type="button" class="seora-a11y__btn" aria-label="תפריט נגישות" aria-expanded="false" aria-controls="seora-a11y-panel">
+    <svg viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false">
+      <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="16" cy="8.6" r="2.3" fill="currentColor"/>
+      <path d="M8.5 12.4c2.4.8 4.9 1.2 7.5 1.2s5.1-.4 7.5-1.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M16 13.8v5.2M16 19l-3.3 6.2M16 19l3.3 6.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <div class="seora-a11y__panel" id="seora-a11y-panel" role="dialog" aria-labelledby="seora-a11y-title" hidden>
+    <div class="seora-a11y__head">
+      <h2 class="seora-a11y__title" id="seora-a11y-title" tabindex="-1">תפריט נגישות</h2>
+      <button type="button" class="seora-a11y__close" aria-label="סגירת תפריט הנגישות">×</button>
+    </div>
+
+    <div class="seora-a11y__size">
+      <span id="seora-a11y-size-label">גודל טקסט</span>
+      <div role="group" aria-labelledby="seora-a11y-size-label">
+        <button type="button" data-fs="-1" aria-label="הקטנת טקסט">−</button>
+        <output aria-live="polite">100%</output>
+        <button type="button" data-fs="1" aria-label="הגדלת טקסט">+</button>
+      </div>
+    </div>
+
+    <div class="seora-a11y__grid">
+      <button type="button" class="seora-a11y__opt" data-k="contrast" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+        ניגודיות גבוהה
+      </button>
+      <button type="button" class="seora-a11y__opt" data-k="gray" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M12 9v11" /></svg>
+        גווני אפור
+      </button>
+      <button type="button" class="seora-a11y__opt" data-k="links" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>
+        הדגשת קישורים
+      </button>
+      <button type="button" class="seora-a11y__opt" data-k="font" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19 9.5 5h1L16 19M6.3 14h7.4"/><path d="M17 19v-6.5M20 19v-6.5"/></svg>
+        גופן קריא
+      </button>
+      <button type="button" class="seora-a11y__opt" data-k="spacing" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 4v16M2.5 6 4 4l1.5 2M2.5 18 4 20l1.5-2"/></svg>
+        ריווח שורות
+      </button>
+      <button type="button" class="seora-a11y__opt" data-k="still" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6" stroke-linecap="round"/></svg>
+        עצירת אנימציות
+      </button>
+      <button type="button" class="seora-a11y__opt" data-k="focus" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 11h.01M11 11h.01M15 11h.01M8 14h8"/></svg>
+        ניווט מקלדת
+      </button>
+      <button type="button" class="seora-a11y__opt" data-k="cursor" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M5 3l13 10-5.7.8 3.4 6.4-2.4 1.2-3.4-6.4L5 19z"/></svg>
+        סמן גדול
+      </button>
+    </div>
+
+    <button type="button" class="seora-a11y__reset">איפוס הגדרות</button>
+
+    <div class="seora-a11y__foot">
+      {%- if a11y_page != blank -%}<a href="{{ a11y_page.url }}">הצהרת נגישות</a>{%- endif -%}
+      <a href="https://wa.me/972523199277?text={{ a11y_wa }}" target="_blank" rel="noopener">דיווח על בעיית נגישות</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var root = document.querySelector('[data-seora-a11y]');
+    if (!root) return;
+    var html = document.documentElement, btn = root.querySelector('.seora-a11y__btn'), panel = root.querySelector('.seora-a11y__panel');
+    var out = root.querySelector('output'), KEYS = ['contrast', 'gray', 'links', 'font', 'spacing', 'still', 'focus', 'cursor'];
+    var state = {};
+    try { state = JSON.parse(localStorage.getItem('seoraA11y') || '{}'); } catch (e) {}
+
+    function save() { try { localStorage.setItem('seoraA11y', JSON.stringify(state)); } catch (e) {} }
+    function pauseVideos() { if (state.still) document.querySelectorAll('video').forEach(function (v) { try { v.pause(); } catch (e) {} }); }
+    function apply() {
+      html.classList.remove('a11y-fs-1', 'a11y-fs-2');
+      if (state.fs) html.classList.add('a11y-fs-' + state.fs);
+      out.textContent = [100, 115, 130][state.fs || 0] + '%';
+      KEYS.forEach(function (k) {
+        html.classList.toggle('a11y-' + k, !!state[k]);
+        var b = root.querySelector('[data-k="' + k + '"]');
+        if (b) b.setAttribute('aria-pressed', state[k] ? 'true' : 'false');
+      });
+      pauseVideos();
+    }
+    function open() { panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); root.querySelector('.seora-a11y__title').focus(); }
+    function close(back) { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); if (back) btn.focus(); }
+
+    btn.addEventListener('click', function () { panel.hidden ? open() : close(false); });
+    root.querySelector('.seora-a11y__close').addEventListener('click', function () { close(true); });
+    root.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) close(true); });
+    document.addEventListener('click', function (e) { if (!panel.hidden && !root.contains(e.target)) close(false); });
+    root.querySelectorAll('[data-fs]').forEach(function (b) {
+      b.addEventListener('click', function () { state.fs = Math.max(0, Math.min(2, (state.fs || 0) + parseInt(b.dataset.fs, 10))); apply(); save(); });
+    });
+    root.querySelectorAll('[data-k]').forEach(function (b) {
+      b.addEventListener('click', function () { var k = b.dataset.k; state[k] = !state[k]; apply(); save(); });
+    });
+    root.querySelector('.seora-a11y__reset').addEventListener('click', function () { state = {}; apply(); save(); });
+
+    apply();
+    document.addEventListener('DOMContentLoaded', pauseVideos);
+    window.addEventListener('load', pauseVideos);
+  })();
+</script>
