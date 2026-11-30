@@ -1,6 +1,6 @@
 # December 2026 campaign (Meta, account SEORA JEWERLY 1389789709633664)
 
-Built 2026-11-30 as an Ads Manager draft; the owner adds a link per ad and publishes.
+Built 2026-11-30 as an Ads Manager draft; published by Claude at the owner's request on 2026-11-30 (campaign, both ad sets and all 8 ads ACTIVE, in Meta review).
 
 - Campaign 52549180333575 "ABO | סייל דצמבר 40% | קריאייטיבים חדשים | תמונות + סרטונים", OUTCOME_SALES, ABO.
 - Ad sets (settings copied from the winning "CBO - November SALE 40% OFF", 40 purchases, ROAS 2.17):
