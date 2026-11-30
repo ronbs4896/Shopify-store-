@@ -8,6 +8,10 @@ Built 2026-11-30 as an Ads Manager draft; the owner adds a link per ad and publi
   Advantage+ placements, 7-day click / 1-day view / 1-day engaged view, 250 ILS daily each.
   - Images 52549180347175: 5 ads (ring 52549181997775, watch 52549182262975, necklace 52549182494175,
     gold earrings 52549182571375, silver earrings 52549182601375).
-  - Videos 52549180348975: empty until the owner sends videos.
+  - Videos 52549180348975: 3 ads, uploaded as they are from the owner's Drive folder (owner choice):
+    ad 52549185183775 "סרטון 1" (video 1623992905662852 SEORA_nov_sale, 19.7 s, creative 2575063969682412),
+    ad 52549185187375 "סרטון 2" (video 1801356911144064 SEORA_MK_sale_v3, Michael Kors 349, 32 s, creative 1098672769868955),
+    ad 52549185194775 "סרטון 3" (video 1849040786377462 YouCamVideo_20261118, 30.5 s, creative 1446099224393198).
+    Videos 1 and 2 say November in the footage; the ad copy names no month. Video copy in video_copy.py / video_copy.json.
 - Link: Meta requires one on image ads, so every ad points to https://www.seora.co.il/ as a placeholder.
 - Copy: copy.py / copy.json (three primary texts and two headlines per ad, adapted from the winning ads; "נובמבר סייל" became "סייל דצמבר").
