@@ -19,5 +19,6 @@ Built 2026-11-30 as an Ads Manager draft; the owner adds a link per ad and publi
   necklace 52549182494175 -> /products/aphrodite-moissanite-necklace, Aphrodite silver SE1049 (1238587368695820),
   gold earrings 52549182571375 -> /products/moe70-gold (1162978026198663),
   silver earrings 52549182601375 -> /products/moe64-silver (1128407740024943).
-  Products matched by comparing the ad image with the store photos. The video ads still point to the home page.
+  Products matched by comparing the ad image with the store photos.
+  Video 2 (Michael Kors) 52549185187375 -> /collections/michael-kors-לנשים (creative 4737911653121377, owner choice). Videos 1 and 3 point to the home page.
 - Copy: copy.py / copy.json (three primary texts and two headlines per ad, adapted from the winning ads; "נובמבר סייל" became "סייל דצמבר").
