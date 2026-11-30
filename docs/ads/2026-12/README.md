@@ -13,5 +13,11 @@ Built 2026-11-30 as an Ads Manager draft; the owner adds a link per ad and publi
     ad 52549185187375 "סרטון 2" (video 1801356911144064 SEORA_MK_sale_v3, Michael Kors 349, 32 s, creative 1098672769868955),
     ad 52549185194775 "סרטון 3" (video 1849040786377462 YouCamVideo_20261118, 30.5 s, creative 1446099224393198).
     Videos 1 and 2 say November in the footage; the ad copy names no month. Video copy in video_copy.py / video_copy.json.
-- Link: Meta requires one on image ads, so every ad points to https://www.seora.co.il/ as a placeholder.
+- Links (2026-11-30, owner request): each image ad got a replacement creative with the product page; copy unchanged.
+  ring 52549181997775 -> /products/mor43-gold (creative 2215204452707015),
+  watch 52549182262975 -> /products/emporio-armani-watch-ar60058 (2400714940466159),
+  necklace 52549182494175 -> /products/aphrodite-moissanite-necklace, Aphrodite silver SE1049 (1238587368695820),
+  gold earrings 52549182571375 -> /products/moe70-gold (1162978026198663),
+  silver earrings 52549182601375 -> /products/moe64-silver (1128407740024943).
+  Products matched by comparing the ad image with the store photos. The video ads still point to the home page.
 - Copy: copy.py / copy.json (three primary texts and two headlines per ad, adapted from the winning ads; "נובמבר סייל" became "סייל דצמבר").
