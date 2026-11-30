@@ -108,7 +108,7 @@
               assign big_icon = false
               if s.design == 'premium'
                 case block.settings.icon
-                  when 'diamond', 'certificate', 'silver', 'shield', 'gift', 'truck', 'refresh'
+                  when 'diamond', 'certificate', 'silver', 'shield', 'gift', 'truck', 'refresh', 'lock', 'clock'
                     assign big_icon = true
                 endcase
               endif
@@ -122,6 +122,8 @@
                 {%- when 'gift' -%}<path d="M9 24h46v9H9z"/><path d="M13 33h38v23H13z"/><path d="M32 24v32"/><path d="M32 24c-3-8-13-12-15-6-1.6 4.6 6 6 15 6zM32 24c3-8 13-12 15-6 1.6 4.6-6 6-15 6z"/>
                 {%- when 'truck' -%}<path d="M5 16h32v26H5z"/><path d="M37 24h11l9 10v8H37z"/><path d="M42 24v10h15"/><circle cx="15" cy="46" r="5"/><circle cx="47" cy="46" r="5"/><path d="M11 22h14M11 28h10"/>
                 {%- when 'refresh' -%}<path d="M18 22h22a13 13 0 0 1 0 26H20"/><path d="M25 14l-8 8 8 8"/><path d="M47 6v6M44 9h6"/>
+                {%- when 'lock' -%}<rect x="13" y="28" width="38" height="29" rx="5"/><path d="M20 28v-7a12 12 0 0 1 24 0v7"/><path d="M26 28v-7a6 6 0 0 1 12 0v7"/><circle cx="32" cy="40" r="3.6"/><path d="M32 43.6v5.4"/><path d="M53 8v6M50 11h6"/>
+                {%- when 'clock' -%}<path d="M23 15l2-10h14l2 10M23 49l2 10h14l2-10"/><circle cx="32" cy="32" r="18"/><circle cx="32" cy="32" r="14"/><path d="M32 23v9l6 4"/><path d="M50 29h3.5v6H50"/><path d="M32 20v1.5M32 42.5V44M20 32h1.5M42.5 32H44"/>
                 {%- else -%}<path d="M19 16h26l12 13-25 28L7 29z"/><path d="M7 29h50"/><path d="M19 16l7 13 6-13 6 13 7-13"/><path d="M26 29l6 28 6-28"/><path d="M13 22.5l6 6.5M51 22.5l-6 6.5"/><path d="M49 6v6M46 9h6M12 8v4M10 10h4M56 36v4M54 38h4"/>
               {%- endcase -%}
             </svg>

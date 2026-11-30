@@ -1,0 +1,828 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product-seora",
+      "blocks": {
+        "badges": {
+          "type": "badges",
+          "settings": {
+            "badge_text": "אחריות יבואן לשנתיים",
+            "badge_bg": "#ffffff",
+            "badge_color": "#1c3027",
+            "badge_icon": "shield",
+            "badge2_text": "",
+            "badge2_bg": "#f5ead6",
+            "badge2_color": "#111111",
+            "show_stock": true,
+            "stock_bg": "#eef4ef",
+            "stock_color": "#1c3027",
+            "stock_icon": "none",
+            "dot_color": "#2e9e4f"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "save_text": "{pct}% הנחה",
+            "show_installments": true,
+            "installments": 5,
+            "installments_text": "או ב{count} תשלומים של {amount} ללא ריבית"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "source": "metafield",
+            "text": ""
+          }
+        },
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "text": "אחריות יבואן לשנתיים על כל שעון",
+            "icon_color": "#111111"
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "truck",
+            "text": "משלוח חינם בהזמנה מעל 299 ₪",
+            "icon_color": "#111111"
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "refresh",
+            "text": "החלפה תוך 14 ימי עסקים",
+            "icon_color": "#111111"
+          }
+        },
+        "feature_4": {
+          "type": "feature",
+          "settings": {
+            "icon": "lock",
+            "text": "תשלום מאובטח בתקן PCI",
+            "icon_color": "#111111"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "swatch_options": "צבע, צבע הצמיד, צבע הטבעת, Color, Colour",
+            "swatch_map": "כסף:linear-gradient(135deg,#f6f6f6 0%,#cfcfcf 30%,#8e8e8e 60%,#e9e9e9 100%)\nצהוב:linear-gradient(135deg,#fbecb2 0%,#eacc6e 35%,#c9a24f 65%,#f5df95 100%)\nרוז:linear-gradient(135deg,#f8dcd2 0%,#ebb9a8 40%,#d99b88 70%,#f4cfc4 100%)\nזהב:linear-gradient(135deg,#fbecb2 0%,#eacc6e 35%,#c9a24f 65%,#f5df95 100%)\nרוז גולד:linear-gradient(135deg,#f8dcd2 0%,#ebb9a8 40%,#d99b88 70%,#f4cfc4 100%)\nSilver:linear-gradient(135deg,#f6f6f6 0%,#cfcfcf 30%,#8e8e8e 60%,#e9e9e9 100%)\nGold:linear-gradient(135deg,#fbecb2 0%,#eacc6e 35%,#c9a24f 65%,#f5df95 100%)\nRose Gold:linear-gradient(135deg,#f8dcd2 0%,#ebb9a8 40%,#d99b88 70%,#f4cfc4 100%)",
+            "bestseller_value": "",
+            "bestseller_text": "הנמכר ביותר",
+            "label_prefix": "בחרו את",
+            "size_guide_text": "מדריך מידות",
+            "size_guide_url": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "cart_btn_height": 4.8,
+            "cart_btn_font": 15,
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false,
+            "skip_cart": false,
+            "show_pickup": false
+          }
+        },
+        "product_details": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "פרטי המוצר",
+            "show_description": true,
+            "content": "",
+            "page": "",
+            "open": true
+          }
+        },
+        "shipping_tab": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "משלוחים",
+            "show_description": false,
+            "content": "<p>ההזמנה מגיעה תוך 5 ימי עסקים לכל היותר (ראשון עד חמישי, לא כולל חגים). המשלוח חינם בהזמנה מעל 299 ₪, ומתחת לסכום הזה הוא עולה 35 ₪. כשההזמנה יוצאת, נשלח מספר מעקב.</p>",
+            "page": "",
+            "open": false
+          }
+        },
+        "returns_tab": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "החלפות והחזרות",
+            "show_description": false,
+            "content": "<p>אפשר להחליף מוצר תוך 14 ימי עסקים מקבלת המשלוח, כל עוד לא נעשה בו שימוש והוא באריזה המקורית עם כל מה שהגיע איתו. ביטול עסקה והחזר כספי מתבצעים לפי <a href=\"/pages/מדיניות-החזרות\">מדיניות ההחזרות</a>, בכפוף לדמי ביטול.</p>",
+            "page": "",
+            "open": false
+          }
+        },
+        "warranty_tab": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "אחריות",
+            "show_description": false,
+            "content": "<p>כל שעון מגיע עם אחריות יבואן לשנתיים. האחריות לא מכסה נזק משימוש לא נכון, מכה, שבר, שריטה או אובדן.</p>",
+            "page": "",
+            "open": false
+          }
+        },
+        "service_tab": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "שירות לקוחות",
+            "show_description": false,
+            "content": "<p>שירות הלקוחות זמין בימים א׳ עד ה׳, 8:00 עד 16:00, לכל שאלה או עזרה בהזמנה.</p><p>אפשר לפנות אלינו בוואטסאפ, בטלפון, באינסטגרם, בפייסבוק או בדוא״ל, ונחזור אליכם מהר ככל האפשר.</p>",
+            "page": "",
+            "open": false
+          }
+        },
+        "trust_bar": {
+          "type": "trust_bar",
+          "settings": {
+            "bg_color": "#f6f2ea",
+            "icon_color": "#1c3027",
+            "item1_icon": "truck",
+            "item1_title": "משלוח חינם מעל 299 ₪",
+            "item1_text": "עד 5 ימי עסקים",
+            "item2_icon": "refresh",
+            "item2_title": "החלפה תוך 14 ימי עסקים",
+            "item2_text": "כל עוד לא נעשה בו שימוש",
+            "item3_icon": "shield",
+            "item3_title": "אחריות יבואן לשנתיים",
+            "item3_text": "על כל שעון",
+            "item4_icon": "lock",
+            "item4_title": "תשלום מאובטח",
+            "item4_text": "באישור תקן PCI"
+          }
+        }
+      },
+      "block_order": [
+        "badges",
+        "title",
+        "price",
+        "text",
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4",
+        "variant_picker",
+        "buy_buttons",
+        "product_details",
+        "shipping_tab",
+        "returns_tab",
+        "warranty_tab",
+        "service_tab",
+        "trust_bar"
+      ],
+      "settings": {
+        "stock_in_text": "במלאי ומוכן למשלוח",
+        "stock_out_text": "אזל מהמלאי",
+        "stock_low_limit": 10,
+        "stock_low_text": "נשארו רק {n} יחידות במלאי",
+        "stock_one_text": "נשארה יחידה אחת במלאי",
+        "currency_symbol": "₪",
+        "accent_color": "#a8894f",
+        "dark_color": "#111111",
+        "text_color": "#111111",
+        "sale_color": "#111111",
+        "success_color": "#2e9e4f",
+        "button_bg": "#1c3027",
+        "button_text_color": "#ffffff",
+        "button_radius": 12,
+        "title_size": 28,
+        "price_size": 34,
+        "swatch_size": 56,
+        "pill_height": 64,
+        "pill_min_width": 160,
+        "media_size": "medium",
+        "media_position": "left",
+        "gallery_layout": "thumbnail",
+        "mobile_thumbnails": "show",
+        "media_fit": "contain",
+        "image_zoom": "lightbox",
+        "constrain_to_viewport": false,
+        "hide_variants": true,
+        "display_variant_image_first": false,
+        "enable_video_looping": true,
+        "enable_sticky_info": true,
+        "media_badge_text": "נמכר ביותר",
+        "media_badge_icon": "fire",
+        "show_media_arrows": true,
+        "color_scheme": "background-1",
+        "bg_color": "#faf8f5",
+        "features_style": "list",
+        "padding_top": 28,
+        "padding_bottom": 60,
+        "design": "premium",
+        "media_badge_collection": "הנמכרים-ביותר"
+      }
+    },
+    "seora_trust_orbit": {
+      "type": "seora-trust-orbit",
+      "blocks": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "icon": "shield",
+            "title": "אחריות יבואן לשנתיים",
+            "text": "כל שעון מגיע עם אחריות יבואן לשנתיים, כך שאפשר לענוד אותו בראש שקט."
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "icon": "truck",
+            "title": "משלוח חינם מעל 299 ₪",
+            "text": "ההזמנה מגיעה תוך 5 ימי עסקים לכל היותר, ומספר מעקב נשלח ברגע שהיא יוצאת."
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "icon": "return",
+            "title": "החלפה תוך 14 ימי עסקים",
+            "text": "אפשר להחליף שעון תוך 14 ימי עסקים מקבלת המשלוח, כל עוד לא נעשה בו שימוש והוא באריזה המקורית."
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "icon": "lock",
+            "title": "תשלום מאובטח",
+            "text": "התשלום באתר מוצפן ומאובטח בתקן PCI."
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4"
+      ],
+      "settings": {
+        "heading": "חשוב לנו שתדעו",
+        "image_source": "product",
+        "image": "shopify://shop_images/seora-orbit-liel.png",
+        "image_rotate": 0,
+        "pill_1_icon": "shield",
+        "pill_1_text": "אחריות יבואן לשנתיים",
+        "pill_1_text_mobile": "אחריות לשנתיים",
+        "pill_2_icon": "truck",
+        "pill_2_text": "משלוח חינם מעל 299 ₪",
+        "pill_2_text_mobile": "משלוח חינם",
+        "pill_3_icon": "return",
+        "pill_3_text": "החלפה תוך 14 ימי עסקים",
+        "pill_3_text_mobile": "",
+        "show_bursts": true,
+        "bg_color": "#ffffff",
+        "text_color": "#111111",
+        "body_color": "#2b2b2b",
+        "icon_color": "#111111",
+        "ring_color": "#d3ded6",
+        "burst_color": "#cddbd0",
+        "pill_border_color": "#111111",
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 32
+      }
+    },
+    "seora_video_reviews": {
+      "type": "seora-video-reviews",
+      "blocks": {
+        "video_1": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/5E50AE8B-C85B-4725-ACF0-DBE2BF396EFB.mp4",
+            "name": "מור מוסרי"
+          }
+        },
+        "video_3": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/IMG_2187.MOV",
+            "name": "מוריה גולקין"
+          }
+        },
+        "video_gGjTLT": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/IMG_4080_abbe9256-67f9-40b0-bc24-be94df60cb3e.mp4",
+            "name": "עדי דסקלוביץ׳"
+          }
+        },
+        "video_gfQUkJ": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/IMG_9007.mov",
+            "name": "חווי וורוד"
+          }
+        },
+        "video_2": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/IMG_3893.mov",
+            "name": "נועה טהר"
+          }
+        },
+        "video_5": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/IMG_7445.mp4",
+            "name": "מוריה גולקין"
+          }
+        },
+        "video_4": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/732270aea84e49faaa59f393c84927fc.MOV",
+            "name": ""
+          }
+        },
+        "video_6": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/6d8f4924-be97-478f-b8b6-dadd7bd95947.MP4",
+            "name": "אוראל אלקסלי"
+          }
+        },
+        "video_7": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/bbf01170-e1f0-4c59-96d1-3b24994cc302.MP4",
+            "name": "איתן ברקוביץ"
+          }
+        },
+        "video_8": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/acf9637b-0bbb-4fd6-8ea8-ad0a6a0765b9.MP4",
+            "name": "ברי שפס"
+          }
+        },
+        "video_9": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/39e746bc-297b-47be-a01d-cc1a24fc2ebf.MP4",
+            "name": "רון בן שושן"
+          }
+        }
+      },
+      "block_order": [
+        "video_1",
+        "video_3",
+        "video_gGjTLT",
+        "video_gfQUkJ",
+        "video_2",
+        "video_5",
+        "video_4",
+        "video_6",
+        "video_7",
+        "video_8",
+        "video_9"
+      ],
+      "settings": {
+        "heading": "מה הלקוחות שלנו אומרים",
+        "subheading": "",
+        "card_width": 240,
+        "card_width_mobile": 62,
+        "gap": 10,
+        "radius": 12,
+        "bg_color": "",
+        "heading_color": "#111111",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "shoppable_video_new_yQVWcy": {
+      "type": "shoppable-video-new",
+      "blocks": {
+        "item_7PW99j": {
+          "type": "item",
+          "settings": {
+            "video": "shopify://files/videos/5E50AE8B-C85B-4725-ACF0-DBE2BF396EFB.mp4",
+            "video_autoplay": true,
+            "badge": "NEW",
+            "badge_bg_color": "#f6f6f6",
+            "badge_color": "#000000",
+            "icon": "eye",
+            "views": "",
+            "views_bg_color": "#fff7f9",
+            "views_color": "#d50000",
+            "product": "",
+            "product_bg_color": "#ffffff",
+            "product_text_color": "#000000"
+          }
+        },
+        "item_4HPNYy": {
+          "type": "item",
+          "settings": {
+            "video": "shopify://files/videos/IMG_3893.mov",
+            "video_autoplay": true,
+            "badge": "NEW",
+            "badge_bg_color": "#f6f6f6",
+            "badge_color": "#000000",
+            "icon": "eye",
+            "views": "",
+            "views_bg_color": "#fff7f9",
+            "views_color": "#d50000",
+            "product": "",
+            "product_bg_color": "#ffffff",
+            "product_text_color": "#000000"
+          }
+        },
+        "item_K9A8PD": {
+          "type": "item",
+          "settings": {
+            "video": "shopify://files/videos/IMG_2187.MOV",
+            "video_autoplay": true,
+            "badge": "NEW",
+            "badge_bg_color": "#f6f6f6",
+            "badge_color": "#000000",
+            "icon": "eye",
+            "views": "",
+            "views_bg_color": "#fff7f9",
+            "views_color": "#d50000",
+            "product": "",
+            "product_bg_color": "#ffffff",
+            "product_text_color": "#000000"
+          }
+        },
+        "item_6cg7TT": {
+          "type": "item",
+          "settings": {
+            "video": "shopify://files/videos/732270aea84e49faaa59f393c84927fc.MOV",
+            "video_autoplay": true,
+            "badge": "NEW",
+            "badge_bg_color": "#f6f6f6",
+            "badge_color": "#000000",
+            "icon": "eye",
+            "views": "1.7k",
+            "views_bg_color": "#fff7f9",
+            "views_color": "#d50000",
+            "product": "",
+            "product_bg_color": "#ffffff",
+            "product_text_color": "#000000"
+          }
+        },
+        "item_YCKPFB": {
+          "type": "item",
+          "settings": {
+            "video": "shopify://files/videos/IMG_7445.mp4",
+            "video_autoplay": true,
+            "badge": "חדש",
+            "badge_bg_color": "#f6f6f6",
+            "badge_color": "#000000",
+            "icon": "eye",
+            "views": "",
+            "views_bg_color": "#fff7f9",
+            "views_color": "#d50000",
+            "product": "solbraceletsewithmossanitediamonds",
+            "product_bg_color": "#ffffff",
+            "product_text_color": "#000000"
+          }
+        },
+        "item_n4tmFY": {
+          "type": "item",
+          "settings": {
+            "video": "shopify://files/videos/6d8f4924-be97-478f-b8b6-dadd7bd95947.MP4",
+            "video_autoplay": true,
+            "badge": "חדש",
+            "badge_bg_color": "#f6f6f6",
+            "badge_color": "#000000",
+            "icon": "eye",
+            "views": "",
+            "views_bg_color": "#fff7f9",
+            "views_color": "#d50000",
+            "product": "ovalsolitairemoissaniteearrings-modelse1064",
+            "product_bg_color": "#ffffff",
+            "product_text_color": "#000000"
+          }
+        },
+        "item_k343zx": {
+          "type": "item",
+          "settings": {
+            "video": "shopify://files/videos/bbf01170-e1f0-4c59-96d1-3b24994cc302.MP4",
+            "video_autoplay": true,
+            "badge": "חדש",
+            "badge_bg_color": "#f6f6f6",
+            "badge_color": "#000000",
+            "icon": "eye",
+            "views": "",
+            "views_bg_color": "#fff7f9",
+            "views_color": "#d50000",
+            "product": "",
+            "product_bg_color": "#ffffff",
+            "product_text_color": "#000000"
+          }
+        },
+        "item_PNQaaL": {
+          "type": "item",
+          "settings": {
+            "video": "shopify://files/videos/acf9637b-0bbb-4fd6-8ea8-ad0a6a0765b9.MP4",
+            "video_autoplay": true,
+            "badge": "חדש",
+            "badge_bg_color": "#f6f6f6",
+            "badge_color": "#000000",
+            "icon": "eye",
+            "views": "",
+            "views_bg_color": "#fff7f9",
+            "views_color": "#d50000",
+            "product": "",
+            "product_bg_color": "#ffffff",
+            "product_text_color": "#000000"
+          }
+        },
+        "item_ckbtt7": {
+          "type": "item",
+          "settings": {
+            "video": "shopify://files/videos/39e746bc-297b-47be-a01d-cc1a24fc2ebf.MP4",
+            "video_autoplay": true,
+            "badge": "חדש",
+            "badge_bg_color": "#f6f6f6",
+            "badge_color": "#000000",
+            "icon": "eye",
+            "views": "",
+            "views_bg_color": "#fff7f9",
+            "views_color": "#d50000",
+            "product": "",
+            "product_bg_color": "#ffffff",
+            "product_text_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "item_7PW99j",
+        "item_4HPNYy",
+        "item_K9A8PD",
+        "item_6cg7TT",
+        "item_YCKPFB",
+        "item_n4tmFY",
+        "item_k343zx",
+        "item_PNQaaL",
+        "item_ckbtt7"
+      ],
+      "disabled": true,
+      "name": "Shoppable videos",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "container": true,
+        "heading": "",
+        "heading_size": "h1",
+        "description": "<p>מה הלקוחות שלנו אומרים</p>",
+        "slider_speed": 300,
+        "slider_nav": true,
+        "slider_pagination": true,
+        "slider_pagination_type": "bullets",
+        "slider_scrollbar": true,
+        "slider_partial_slides_mobile": true,
+        "slider_autoplay": 0,
+        "gap": 10,
+        "card_border_width": 1,
+        "card_border_radius": 16,
+        "badge_border_radius": 3,
+        "card_box_shadow": false,
+        "card_equal_height": true,
+        "breakpoint_xs": 1,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 3,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "padding_top": 36,
+        "padding_bottom": 64
+      }
+    },
+    "featured_collection_tP9GP7": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "title": "הנמכרים ביותר",
+        "description": "",
+        "collection_text_alignment": "left",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "הנמכרים-ביותר",
+        "show_collection_image": false,
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "navigation_on_desk": true,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "show_scroll_tags": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 14,
+        "enable_quick_add": false,
+        "show_secondary_add": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "navigation_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_xBTq9P": {
+      "type": "image-banner",
+      "custom_css": [
+        "@media screen and (max-width: 750px) {.banner, slideshow-component {display: none; }}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/e96f9382-86f5-4e20-8f82-57255a62a5a9.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_banner_gAjwMV": {
+      "type": "image-banner",
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.banner, slideshow-component {display: none; }}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image_2": "shopify://shop_images/5381de88-5264-448c-b231-5613f148e1d7.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92": {
+      "type": "collapsible-content",
+      "blocks": {
+        "template--20428573212984__e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92-collapsible_row-2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "תוך כמה זמן ההזמנה מגיעה?",
+            "icon": "none",
+            "row_content": "<p>ההזמנה מגיעה תוך 5 ימי עסקים לכל היותר (ראשון עד חמישי, לא כולל חגים). המשלוח חינם בהזמנה מעל 299 ₪, ומתחת לסכום הזה הוא עולה 35 ₪. כשההזמנה יוצאת, נשלח מספר מעקב.</p>",
+            "page": ""
+          }
+        },
+        "template--20428573212984__e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92-collapsible_row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "איך אפשר לשלם?",
+            "icon": "none",
+            "row_content": "<p>אפשר לשלם בכרטיס אשראי בתשלום מאובטח. בהתאם לסכום ההזמנה אפשר לחלק לתשלומים, בכפוף לתנאי חברת האשראי.</p>",
+            "page": ""
+          }
+        },
+        "4f82fe7e-cbd8-48ee-8eac-c4c0d675189e": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "יש אחריות?",
+            "icon": "none",
+            "row_content": "<p>כן. על כל מוצר יש אחריות יבואן: שנה על תכשיטים ושנתיים על שעונים. האחריות לא מכסה נזק משימוש לא נכון, מכה, שבר, שריטה או אובדן.</p>",
+            "page": ""
+          }
+        },
+        "83ca6b89-d3b8-4d97-9e69-effe4cf282f5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "אפשר להחליף או להחזיר?",
+            "icon": "none",
+            "row_content": "<p>אפשר להחליף מוצר תוך 14 ימי עסקים מקבלת המשלוח, כל עוד לא נעשה בו שימוש והוא באריזה המקורית עם כל מה שהגיע איתו. ביטול עסקה והחזר כספי מתבצעים לפי <a href=\"/pages/מדיניות-החזרות\">מדיניות ההחזרות</a>, בכפוף לדמי ביטול.</p>",
+            "page": ""
+          }
+        },
+        "b063c876-e8c2-4de3-aff7-6afa1ce75e44": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "אפשר לשנות מידה של טבעת אחרי ההזמנה?",
+            "icon": "none",
+            "row_content": "<p>בחלק מהדגמים אפשר לשנות מידה. כדאי לבדוק את המידה לפני ההזמנה בעזרת מדריך המידות. אם טעיתם במידה, פנו לשירות הלקוחות ונבדוק מה אפשר לעשות.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_b4p7hR": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "איך עוקבים אחרי ההזמנה?",
+            "icon": "none",
+            "row_content": "<p>כשההזמנה יוצאת למשלוח, נשלחת הודעה עם מספר מעקב וקישור לבדיקת הסטטוס. אפשר גם לפנות לשירות הלקוחות עם מספר ההזמנה.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--20428573212984__e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92-collapsible_row-2",
+        "template--20428573212984__e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92-collapsible_row-3",
+        "4f82fe7e-cbd8-48ee-8eac-c4c0d675189e",
+        "83ca6b89-d3b8-4d97-9e69-effe4cf282f5",
+        "b063c876-e8c2-4de3-aff7-6afa1ce75e44",
+        "collapsible_row_b4p7hR"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "שאלות נפוצות",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "accent-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "small",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "<strong>תכשיטים משלימים להזמנה שלך</strong>",
+        "heading_size": "h1",
+        "collection_text_alignment": "center",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "inverse",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 14,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "41eff030-bfe6-4439-9af3-bc24e7cb0559": {
+      "type": "custom-fonts",
+      "blocks": {
+        "abd19213-10d7-45b5-b8e0-532450e7ddab": {
+          "type": "image",
+          "settings": {
+            "name": "customfont",
+            "custom_font_weight": "none",
+            "custom_font_style": "none",
+            "custom_font_url": "",
+            "apply_h1": true,
+            "apply_h2": true,
+            "apply_h3": true,
+            "apply_h4": true,
+            "apply_h5": true,
+            "apply_h6": true,
+            "apply_span": true,
+            "apply_p": true,
+            "apply_custom": ""
+          }
+        }
+      },
+      "block_order": [
+        "abd19213-10d7-45b5-b8e0-532450e7ddab"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "seora_trust_orbit",
+    "seora_video_reviews",
+    "shoppable_video_new_yQVWcy",
+    "featured_collection_tP9GP7",
+    "image_banner_xBTq9P",
+    "image_banner_gAjwMV",
+    "e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92",
+    "related-products",
+    "41eff030-bfe6-4439-9af3-bc24e7cb0559"
+  ]
+}

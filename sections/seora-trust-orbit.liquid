@@ -107,6 +107,12 @@
                   <path d="M32 24c-3-8-13-12-15-6-1.6 4.6 6 6 15 6zM32 24c3-8 13-12 15-6 1.6 4.6-6 6-15 6z"/>
                 {%- when 'return' -%}
                   <path d="M18 22h22a13 13 0 0 1 0 26H20"/><path d="M25 14l-8 8 8 8"/><path d="M47 6v6M44 9h6"/>
+                {%- when 'watch' -%}
+                  <path d="M23 15l2-10h14l2 10M23 49l2 10h14l2-10"/><circle cx="32" cy="32" r="18"/><circle cx="32" cy="32" r="14"/>
+                  <path d="M32 23v9l6 4"/><path d="M50 29h3.5v6H50"/><path d="M32 20v1.5M32 42.5V44M20 32h1.5M42.5 32H44"/>
+                {%- when 'lock' -%}
+                  <rect x="13" y="28" width="38" height="29" rx="5"/><path d="M20 28v-7a12 12 0 0 1 24 0v7"/><path d="M26 28v-7a6 6 0 0 1 12 0v7"/>
+                  <circle cx="32" cy="40" r="3.6"/><path d="M32 43.6v5.4"/><path d="M53 8v6M50 11h6"/>
                 {%- else -%}
                   <path d="M19 16h26l12 13-25 28L7 29z"/><path d="M7 29h50"/><path d="M19 16l7 13 6-13 6 13 7-13"/><path d="M26 29l6 28 6-28"/><path d="M13 22.5l6 6.5M51 22.5l-6 6.5"/>
                   <path d="M49 6v6M46 9h6M12 8v4M10 10h4M56 36v4M54 38h4"/>
@@ -168,6 +174,8 @@
                 {%- when 'shield' -%}<path d="M12 3l7.5 3v5.5c0 4.7-3.3 8-7.5 9.5-4.2-1.5-7.5-4.8-7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.4-4.4"/>
                 {%- when 'cert' -%}<path d="M5 3h9l4 4v6"/><path d="M5 3v17h8"/><path d="M8 8h6M8 11.5h7M8 15h4"/><circle cx="17" cy="17" r="3.2"/><path d="M15.2 19.7 14.5 22.5l2.5-1.1 2.5 1.1-.7-2.8"/>
                 {%- when 'truck' -%}<path d="M2.5 6.5h12v10h-12z"/><path d="M14.5 9.5h4l3 3.5v3.5h-7z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/>
+                {%- when 'return' -%}<path d="M7.5 8.5h8a5.5 5.5 0 0 1 0 11H8"/><path d="M11 5 7.5 8.5 11 12"/>
+                {%- when 'watch' -%}<path d="M9 6.2 9.8 2.5h4.4l.8 3.7M9 17.8l.8 3.7h4.4l.8-3.7"/><circle cx="12" cy="12" r="6.3"/><path d="M12 9v3l2.2 1.4"/>
                 {%- else -%}<path d="M12 3c.8 4.6 2.4 6.2 7 7-4.6.8-6.2 2.4-7 7-.8-4.6-2.4-6.2-7-7 4.6-.8 6.2-2.4 7-7z"/><path d="M19 15.5c.3 1.6.9 2.2 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.3 2.2-.9 2.5-2.5z"/>
               {%- endcase -%}
             </svg>
@@ -274,13 +282,13 @@
     { "type": "image_picker", "id": "image", "label": "תמונה נבחרת", "info": "הכי יפה עם PNG שקוף (בלי רקע). משמשת גם כגיבוי למוצר בלי תמונה" },
     { "type": "range", "id": "image_rotate", "label": "סיבוב התמונה", "min": -20, "max": 20, "step": 1, "unit": "°", "default": -8 },
     { "type": "header", "content": "תגיות סביב התמונה" },
-    { "type": "select", "id": "pill_1_icon", "label": "תגית 1: אייקון", "default": "spark", "options": [ { "value": "spark", "label": "ניצוץ" }, { "value": "shield", "label": "מגן" }, { "value": "cert", "label": "תעודה" }, { "value": "truck", "label": "משלוח" } ] },
+    { "type": "select", "id": "pill_1_icon", "label": "תגית 1: אייקון", "default": "spark", "options": [ { "value": "spark", "label": "ניצוץ" }, { "value": "shield", "label": "מגן" }, { "value": "cert", "label": "תעודה" }, { "value": "truck", "label": "משלוח" }, { "value": "return", "label": "החלפה" }, { "value": "watch", "label": "שעון" } ] },
     { "type": "text", "id": "pill_1_text", "label": "תגית 1: טקסט", "default": "מואסנייט D VVS1" },
     { "type": "text", "id": "pill_1_text_mobile", "label": "תגית 1: טקסט במובייל (לא חובה)" },
-    { "type": "select", "id": "pill_2_icon", "label": "תגית 2: אייקון", "default": "shield", "options": [ { "value": "spark", "label": "ניצוץ" }, { "value": "shield", "label": "מגן" }, { "value": "cert", "label": "תעודה" }, { "value": "truck", "label": "משלוח" } ] },
+    { "type": "select", "id": "pill_2_icon", "label": "תגית 2: אייקון", "default": "shield", "options": [ { "value": "spark", "label": "ניצוץ" }, { "value": "shield", "label": "מגן" }, { "value": "cert", "label": "תעודה" }, { "value": "truck", "label": "משלוח" }, { "value": "return", "label": "החלפה" }, { "value": "watch", "label": "שעון" } ] },
     { "type": "text", "id": "pill_2_text", "label": "תגית 2: טקסט", "default": "אחריות יבואן לשנה" },
     { "type": "text", "id": "pill_2_text_mobile", "label": "תגית 2: טקסט במובייל (לא חובה)", "default": "אחריות לשנה" },
-    { "type": "select", "id": "pill_3_icon", "label": "תגית 3: אייקון", "default": "cert", "options": [ { "value": "spark", "label": "ניצוץ" }, { "value": "shield", "label": "מגן" }, { "value": "cert", "label": "תעודה" }, { "value": "truck", "label": "משלוח" } ] },
+    { "type": "select", "id": "pill_3_icon", "label": "תגית 3: אייקון", "default": "cert", "options": [ { "value": "spark", "label": "ניצוץ" }, { "value": "shield", "label": "מגן" }, { "value": "cert", "label": "תעודה" }, { "value": "truck", "label": "משלוח" }, { "value": "return", "label": "החלפה" }, { "value": "watch", "label": "שעון" } ] },
     { "type": "text", "id": "pill_3_text", "label": "תגית 3: טקסט", "default": "תעודת GRA" },
     { "type": "text", "id": "pill_3_text_mobile", "label": "תגית 3: טקסט במובייל (לא חובה)" },
     { "type": "header", "content": "צבעים" },
@@ -304,7 +312,7 @@
       "name": "שורה",
       "limit": 6,
       "settings": [
-        { "type": "select", "id": "icon", "label": "אייקון", "default": "gem", "options": [ { "value": "gem", "label": "יהלום" }, { "value": "cert", "label": "תעודה" }, { "value": "silver", "label": "כסף 925" }, { "value": "shield", "label": "אחריות" }, { "value": "truck", "label": "משלוח" }, { "value": "gift", "label": "מתנה" }, { "value": "return", "label": "החלפה" } ] },
+        { "type": "select", "id": "icon", "label": "אייקון", "default": "gem", "options": [ { "value": "gem", "label": "יהלום" }, { "value": "cert", "label": "תעודה" }, { "value": "silver", "label": "כסף 925" }, { "value": "shield", "label": "אחריות" }, { "value": "truck", "label": "משלוח" }, { "value": "gift", "label": "מתנה" }, { "value": "return", "label": "החלפה" }, { "value": "watch", "label": "שעון" }, { "value": "lock", "label": "תשלום מאובטח" } ] },
         { "type": "text", "id": "title", "label": "כותרת" },
         { "type": "textarea", "id": "text", "label": "טקסט" }
       ]
