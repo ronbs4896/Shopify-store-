@@ -20,5 +20,7 @@ Built 2026-11-30 as an Ads Manager draft; the owner adds a link per ad and publi
   gold earrings 52549182571375 -> /products/moe70-gold (1162978026198663),
   silver earrings 52549182601375 -> /products/moe64-silver (1128407740024943).
   Products matched by comparing the ad image with the store photos.
-  Video 2 (Michael Kors) 52549185187375 -> /collections/michael-kors-לנשים (creative 4737911653121377, owner choice). Videos 1 and 3 point to the home page.
+  Video 2 (Michael Kors) 52549185187375 -> /collections/michael-kors-לנשים (creative 4737911653121377, owner choice). Video 1 52549185183775 -> /collections/הנמכרים-ביותר (creative 1178110444950020): the video shows 11 products, nearly all in that collection.
+  Video 3 (YouCam) 52549185194775 -> /products/aphrodite-necklace-with-moissanite-diamonds-model-se1048 (creative 1699438141831110): a woman tries on the gold Aphrodite necklace (heart and four round stones) and round drop earrings.
+  Time-bound content in the footage: video 1 says "last day of November sale", video 2 "until the end of November", video 3 says "Black Friday" and "on top of the discount with my code".
 - Copy: copy.py / copy.json (three primary texts and two headlines per ad, adapted from the winning ads; "נובמבר סייל" became "סייל דצמבר").
